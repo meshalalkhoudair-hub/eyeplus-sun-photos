@@ -1,0 +1,17 @@
+/* Brand pages with pictures: lens guide, rimless, how it is made */
+.content--single-page:has(.content-entry > p > img) { width: 100% !important; max-width: 1200px; padding: 0 !important; background: transparent !important; }
+.content--single-page:has(.content-entry > p > img) > h1 { color: #0b2c4a; font-size: 44px; line-height: 1.3; margin: 0 0 12px; }
+.content-entry:has(> p > img) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 64px; color: #3a4a59; font-size: 18px; line-height: 1.85; }
+.content-entry:has(> p > img) > * { margin: 0 !important; }
+.content-entry:has(> p > img) > p:first-child { grid-column: 1 / -1; max-width: 640px; font-size: 21px; margin-bottom: 40px !important; }
+.content-entry > p > img { display: block; width: 100%; height: auto; margin: 0; border-radius: 4px; }
+.content-entry > p:has(> img) { grid-row: span 2; margin-bottom: 72px !important; }
+.content-entry > p:has(> img):has(+ p > img) { grid-row: auto; grid-column: 1 / -1; }
+.content-entry:has(> p > img) > h2 { align-self: end; color: #0b2c4a; font-size: 30px; line-height: 1.35; font-weight: 700; margin-bottom: 12px !important; }
+.content-entry > p:has(> img) + h2 + p { align-self: start; max-width: 440px; margin-bottom: 72px !important; }
+.content-entry:has(> p > img) > h2:has(+ ul), .content-entry:has(> p > img) > h2:has(+ ol) { grid-column: 1 / -1; border-top: 1px solid #c8c8c8; padding-top: 40px; }
+.content-entry:has(> p > img) > ul, .content-entry:has(> p > img) > ol { grid-column: 1 / -1; max-width: 720px; list-style: disc; padding: 0; padding-inline-start: 20px; }
+.content-entry:has(> p > img) > :is(ul, ol) + p:not(:last-child) { grid-column: 1 / -1; font-size: 14px; color: #63707c; margin-top: 16px !important; }
+.content-entry:has(> p > img) > p:last-child { grid-column: 1 / -1; margin-top: 36px !important; }
+.content-entry:has(> p > img) > p:last-child a { display: inline-block; background: #0b2c4a; color: #ffffff !important; padding: 12px 36px; border-radius: 4px; text-decoration: none !important; font-weight: 700; }
+@media (max-width: 767px) { .content--single-page:has(.content-entry > p > img) > h1 { font-size: 30px; } .content-entry:has(> p > img) { display: block; font-size: 16px; } .content-entry:has(> p > img) > p:first-child { font-size: 18px; margin-bottom: 28px !important; } .content-entry > p:has(> img) { margin-bottom: 20px !important; } .content-entry > p:has(> img):has(+ p > img) { margin-bottom: 40px !important; } .content-entry:has(> p > img) > h2 { font-size: 23px; margin-bottom: 6px !important; } .content-entry > p:has(> img) + h2 + p { max-width: none; margin-bottom: 44px !important; } .content-entry:has(> p > img) > p:last-child a { display: block; text-align: center; } }
