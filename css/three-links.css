@@ -11,7 +11,7 @@
 @media (min-width: 640px) {
   .s-block--enhanced-slider { --room: 76px; }
   .s-block--enhanced-slider .home-slider__cta { width: 300px; height: 64px !important; font-size: 22px !important; }
-  [data-live-block="178442110"] { padding-top: calc(20.81% + 84px) !important; }
+  [data-live-block="178442110"] { padding-top: calc(20.81% + 102px) !important; }
   [data-live-block="178442110"] > div { gap: 16px !important; }
 }
-@media (min-width: 1024px) { [data-live-block="178442110"] { padding-top: calc(20.81% + 98px) !important; } }
+@media (min-width: 1024px) { [data-live-block="178442110"] { padding-top: calc(20.81% + 116px) !important; } }
